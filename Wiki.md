@@ -96,7 +96,8 @@ Ook heb ik nog een test in w3c gedaan. Hier kreeg ik een aantal errors omdat ik 
 
 ###  Resultaat
 
-Uiteindelijk heb ik mijn kaartje afgekregen en daar ben ik erg blij mee
+Uiteindelijk heb ik mijn kaartje afgekregen en daar ben ik erg blij mee. Ik had het helaas niet erin kunnen doen omdat ik problemen had met de darkmode maar over het algemeen is het erg goed gelukt omdat alles functioneel, responsive en toegankelijk is. Hieronder heb ik een foto van mijn kaartje ingevoegd samen met een live-link:
+
 
 
 # 9 Februari 2024
