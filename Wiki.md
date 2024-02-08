@@ -1,5 +1,102 @@
-# Analyseren
-# Designen
-# Bouwen
-# Integreren
-# Testen
+# 5 Februari 2024
+## Analyseren
+Voor het begin van sprint 7 hebben we een nieuwe deeltaak gekregen namelijk: Redesign je visitekaartje met Node en data uit de [whois.fdnd.nl](https://whois.fdnd.nl/) API.
+
+Door het gebruik van Node.js en het uploaden naar Cyclic is het ook mogelijk om server-side aanpassingen te doen.
+
+In deze wiki laat ik de opbouw en progressie van deze zien door middel van de verschillende fases van de development-life-cycle en op basis van datum.
+
+### Aantekeningen over Node
+
+Op maandag heb ik verschillende aantekeningen gemaakt deze heb ik hieronder ingevoegd
+
+## Bouwen
+
+### Installatie Node.js 
+
+Ook heb ik deze dag nog node.js op mijn laptop geinstalleerd. Daarna heb ik deze leertaak geforked zodat ik het ook voor dit project kon installeren. Tenslotte moest ik in de terminal van Vscode nog ```npm install``` invoeren en toen werden alle packages opgehaald en geïnstalleerd.
+
+### Opdracht 1: Haal oude visitekaartje op
+
+Daarnaast heb ik ook nog mijn oude visite kaartje opgehaald en onderverdeeld in de 3 ejs bestanden die we hebben gekregen. 
+
+Namelijk:
+1. ```head.ejs``` hier komen alle 'meta' bestanden van de HTML in. Zoals het openen van de html en body maar ook het linken van verschillende CSS bestanden of scripts van JS. 
+
+2. ```index.ejs``` in dit bestand komt alle 'platte' HTML in te staan zoals alle divjes en andere elementen die daarbij horen.
+
+3. ```foot.ejs``` tenslotte is er ook nog de foot.ejs hier komt enkel het afsluiten van de body en html in te staan.
+
+Alle andere assets zoals images en gedownloade lettertypes komen in de public folder terecht. 
+
+## Testen
+
+Tenslotte heb ik ook nog even getest of de server daadwerkelijk wilt opstarten. Door in de terminal het command ```npm start``` in te voeren start de server op en kon ik definitief aan de slag.
+
+
+# 6 Februari 2024
+## Ontwerpen
+
+Op deze dinsdag ben ik begonnen met het ontwerpen van een nieuw visitekaartje. Voor de allereerste sprint maakte ik gebruik van een kaartje dat van kant flipte mocht er overheen gehoverd worden. Echter was dit niet responsive en ben ik opnieuw begonnen met het designen. Waar ik deze keer de focus op wou leggen was het maken van een custom cursor op de site omdat dit erg leuk eruitzag bij het inspiratie opdoen. Ook had ik na wat andere designs van verschillende sites een kleurpallet gemaakt die ik ging gebruiken. Deze heb ik hieronder ingevoegd:
+
+### Kleurpallet
+
+### 4 schetsen
+
+Nadat ik wat inspiratie had opgedaan kwam ik al snel uit op een design. Deze heb ik heel snel geschetst, hieronder heb ik er een plaatje van ingevoegd:
+
+### Breakdown schets
+
+Daarnaast heb ik ook nog een breakdown schets gemaakt. Ik heb zowel HTML als CSS elementen hiervoor gebruikt (CSS is met oranje aangegeven) omdat ik dit heb gemaakt had ik zelf al een goede basis liggen voor wat ik ging maken en wat ik ervoor nodig had. Hieronder heb ik een plaatje ingevoegd:
+
+
+
+### Ontwerp in Figma
+
+Tenslotte heb ik ook nog het ontwerp in Figma gemaakt zodat ik het me beter in kon beelden. Ik heb zowel gekozen als een darkmode als lightmode versie die ik wil gaan toepassen. Hieronder heb ik ook nog een plaatje en een link ingevoegd:
+
+[Ontwerp in Figma Sprint 7](https://www.figma.com/file/ZbgQAaT74u7NEfjiNOJxJv/Untitled?type=design&node-id=0%3A1&mode=design&t=buL8TZ06iNrXAidj-1)
+
+
+# 7 Februari 2024
+## Analyseren
+
+### Aantekeningen over values, types en operators.
+Ook kregen we verschillende aantekeningen over values, types en operators. Deze aantekeningen heb ik hieronder ingevoegd:
+
+## Integreren
+
+Daarnaast heb ik ook nog mijn site live gezet door middel van cyclic.sh. Wat ik moest doen was een account aanmaken door in te loggen via GitHub. Daarna kon ik mijn repo linken en werd er een link voor mij gegenereerd deze is: [Cyclic Link](https://amused-gold-hospital-gown.cyclic.app) 
+
+img
+
+
+## Bouwen
+
+Op deze dag ben ik begonnen met het bouwen van het nieuwe kaartje. Ik heb eerst mijn HTML uitgeschreven en toen ben ik begonnen met mijn CSS. Er was een probleem met het positioneren van verschillende elementen om mijn achtergrond werkend te krijgen maar na wat hulp is het gelukt om alles responsive en werkend te krijgen. 
+
+
+# 8 Februari 2024
+
+## Bouwen
+
+Op donderdag ben ik begonnen met het positioneren en animeren van de elementen binnen mijn kaart. Daarna heb ik ook nog geprobeerd om een darkmode versie voor mijn site te maken. Alleen liep ik hier tegen een paar problemen aan omdat het alleen werkte op basis van OS. Ik had nog geprobeerd om een knop in mijn site toe te voegen zodat gebruikers konden wisselen tussen dark en lichtmode maar dit kreeg ik helaas niet werkend. Ik heb hier een issue over ingeschoten.
+
+## Testen
+
+### Lighthouse Test
+
+Om de accessibility te testen heb ik ook nog via Chrome een test laten lopen via Lighthouse. Ik heb er erg op gefocust om mijn site accessible te maken. Toen ik hem had getest kwam er een score van 100 uit dus daar was ik heel erg blij mee. Hieronder heb ik een screenshot ingevoegd:
+
+
+### W3C Validator 
+
+Ook heb ik nog een test in w3c gedaan. Hier kreeg ik een aantal errors omdat ik gebruik heb gemaakt van ejs en de html in 3 delen heb verdeeld. Hieronder heb ik een image ingevoegd:
+
+
+###  Resultaat
+
+Uiteindelijk heb ik mijn kaartje afgekregen en daar ben ik erg blij mee
+
+
+# 9 Februari 2024
