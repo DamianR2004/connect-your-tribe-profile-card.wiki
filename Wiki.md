@@ -143,6 +143,9 @@ Uiteindelijk heb ik mijn kaartje afgekregen en daar ben ik erg blij mee. Ik had 
 ### Tips en tops eindresultaat
 Deze keer hebben we tips en tops gekregen op ons eindresultaat. Hieronder heb ik de foto's ingevoegd:
 
+<img src="https://github.com/DamianR2004/connect-your-tribe-profile-card/assets/144007686/36e6da76-e9e6-4a81-b905-49a608c63045" width="300">
+
+<img src="https://github.com/DamianR2004/connect-your-tribe-profile-card/assets/144007686/dad2c19a-cac5-4977-82e9-2336535d6dfc" width="300">
 
 ### Bekijk site van 3 medestudenten
 
