@@ -33,6 +33,8 @@ Alle andere assets zoals images en gedownloade lettertypes komen in de public fo
 
 Tenslotte heb ik ook nog even getest of de server daadwerkelijk wilt opstarten. Door in de terminal het command ```npm start``` in te voeren start de server op en kon ik definitief aan de slag.
 
+<img width="500" alt="Scherm­afbeelding 2024-02-08 om 21 25 45" src="https://github.com/DamianR2004/connect-your-tribe-profile-card/assets/144007686/b1ab1198-2554-4ec5-95f7-41ba3debc590">
+
 
 # 6 Februari 2024
 ## Ontwerpen
@@ -41,9 +43,13 @@ Op deze dinsdag ben ik begonnen met het ontwerpen van een nieuw visitekaartje. V
 
 ### Kleurpallet
 
+<img width="500" alt="Scherm­afbeelding 2024-02-08 om 21 43 03" src="https://github.com/DamianR2004/connect-your-tribe-profile-card/assets/144007686/0a12c5c3-9cb4-47ee-9f83-64449857f56b">
+
 ### 4 schetsen
 
 Nadat ik wat inspiratie had opgedaan kwam ik al snel uit op een design. Deze heb ik heel snel geschetst, hieronder heb ik er een plaatje van ingevoegd:
+
+
 
 ### Breakdown schets
 
@@ -54,6 +60,9 @@ Daarnaast heb ik ook nog een breakdown schets gemaakt. Ik heb zowel HTML als CSS
 ### Ontwerp in Figma
 
 Tenslotte heb ik ook nog het ontwerp in Figma gemaakt zodat ik het me beter in kon beelden. Ik heb zowel gekozen als een darkmode als lightmode versie die ik wil gaan toepassen. Hieronder heb ik ook nog een plaatje en een link ingevoegd:
+
+<img width="500" alt="Scherm­afbeelding 2024-02-08 om 21 42 57" src="https://github.com/DamianR2004/connect-your-tribe-profile-card/assets/144007686/0cf001f3-a82e-41ad-a299-9b2c9b3c2284">
+
 
 [Ontwerp in Figma Sprint 7](https://www.figma.com/file/ZbgQAaT74u7NEfjiNOJxJv/Untitled?type=design&node-id=0%3A1&mode=design&t=buL8TZ06iNrXAidj-1)
 
@@ -68,7 +77,9 @@ Ook kregen we verschillende aantekeningen over values, types en operators. Deze 
 
 Daarnaast heb ik ook nog mijn site live gezet door middel van cyclic.sh. Wat ik moest doen was een account aanmaken door in te loggen via GitHub. Daarna kon ik mijn repo linken en werd er een link voor mij gegenereerd deze is: [Cyclic Link](https://amused-gold-hospital-gown.cyclic.app) 
 
-img
+<img width="500" alt="Scherm­afbeelding 2024-02-08 om 20 43 19" src="https://github.com/DamianR2004/connect-your-tribe-profile-card/assets/144007686/3f49b45b-a5ab-469d-a041-386ad3c8d60c">
+
+
 
 
 ## Bouwen
@@ -87,6 +98,9 @@ Op donderdag ben ik begonnen met het positioneren en animeren van de elementen b
 ### Lighthouse Test
 
 Om de accessibility te testen heb ik ook nog via Chrome een test laten lopen via Lighthouse. Ik heb er erg op gefocust om mijn site accessible te maken. Toen ik hem had getest kwam er een score van 100 uit dus daar was ik heel erg blij mee. Hieronder heb ik een screenshot ingevoegd:
+<img width="500" alt="Scherm­afbeelding 2024-02-08 om 20 42 40" src="https://github.com/DamianR2004/connect-your-tribe-profile-card/assets/144007686/03d13ec5-be43-48bf-887e-0ab859496508">
+
+
 
 
 ### W3C Validator 
@@ -94,9 +108,15 @@ Om de accessibility te testen heb ik ook nog via Chrome een test laten lopen via
 Ook heb ik nog een test in w3c gedaan. Hier kreeg ik een aantal errors omdat ik gebruik heb gemaakt van ejs en de html in 3 delen heb verdeeld. Hieronder heb ik een image ingevoegd:
 
 
+<img width="500" alt="Scherm­afbeelding 2024-02-08 om 20 42 34" src="https://github.com/DamianR2004/connect-your-tribe-profile-card/assets/144007686/e9629a97-fff8-46d8-9359-1721f78cf7fa">
+
+
 ###  Resultaat
 
 Uiteindelijk heb ik mijn kaartje afgekregen en daar ben ik erg blij mee. Ik had het helaas niet erin kunnen doen omdat ik problemen had met de darkmode maar over het algemeen is het erg goed gelukt omdat alles functioneel, responsive en toegankelijk is. Hieronder heb ik een foto van mijn kaartje ingevoegd samen met een live-link:
+
+<img width="500" alt="Scherm­afbeelding 2024-02-09 om 08 42 33" src="https://github.com/DamianR2004/connect-your-tribe-profile-card/assets/144007686/8f065c35-cfc8-4daa-a1e1-ed50ae189002">
+
 
 [Visitekaartje Node Damian Romeijn](https://amused-gold-hospital-gown.cyclic.app)
 
