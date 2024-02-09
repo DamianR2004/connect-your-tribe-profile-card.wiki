@@ -220,7 +220,7 @@ De javascript zag er ook goed uit, alles was goed gelinkt en werkte ook.
 
 ### Code Review 2e-jaars
 
-Ook heb ik nog een code review van een tweede-jaars gehad. Hier kreeg ik een paar tips(issues) en tops namelijk:
+Ook heb ik nog een code review van een tweede-jaars gehad we hebben even de site en de code doorgenomen. Hier kreeg ik een paar tips(issues) en tops namelijk:
 
 Tips
 
