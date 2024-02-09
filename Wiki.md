@@ -10,7 +10,7 @@ In deze wiki laat ik de opbouw en progressie van deze zien door middel van de ve
 
 Op maandag heb ik verschillende aantekeningen gemaakt deze heb ik hieronder ingevoegd:
 
-![IMG_4497](https://github.com/DamianR2004/connect-your-tribe-profile-card/assets/144007686/a81b921f-3846-4be7-82d3-f6cff6ce2f45)
+<img src="https://github.com/DamianR2004/connect-your-tribe-profile-card/assets/144007686/a81b921f-3846-4be7-82d3-f6cff6ce2f45" width="300">
 
 
 ## Bouwen
@@ -44,6 +44,8 @@ Tenslotte heb ik ook nog even getest of de server daadwerkelijk wilt opstarten. 
 
 Op deze dinsdag ben ik begonnen met het ontwerpen van een nieuw visitekaartje. Voor de allereerste sprint maakte ik gebruik van een kaartje dat van kant flipte mocht er overheen gehoverd worden. Echter was dit niet responsive en ben ik opnieuw begonnen met het designen. Waar ik deze keer de focus op wou leggen was het maken van een custom cursor op de site omdat dit erg leuk eruitzag bij het inspiratie opdoen. Ook had ik na wat andere designs van verschillende sites een kleurpallet gemaakt die ik ging gebruiken. Deze heb ik hieronder ingevoegd:
 
+
+
 ### Kleurpallet
 
 <img width="500" alt="Scherm­afbeelding 2024-02-08 om 21 43 03" src="https://github.com/DamianR2004/connect-your-tribe-profile-card/assets/144007686/0a12c5c3-9cb4-47ee-9f83-64449857f56b">
@@ -52,12 +54,14 @@ Op deze dinsdag ben ik begonnen met het ontwerpen van een nieuw visitekaartje. V
 
 Nadat ik wat inspiratie had opgedaan kwam ik al snel uit op een design. Deze heb ik heel snel geschetst, hieronder heb ik er een plaatje van ingevoegd:
 
-
+<img src="https://github.com/DamianR2004/connect-your-tribe-profile-card/assets/144007686/676a9328-ec49-42ca-9278-dce7907ce29a"  width="400">
+<img src="https://github.com/DamianR2004/connect-your-tribe-profile-card/assets/144007686/eacc154c-027b-4e63-8bfc-090fb59b1daa"  width="400">
 
 ### Breakdown schets
 
 Daarnaast heb ik ook nog een breakdown schets gemaakt. Ik heb zowel HTML als CSS elementen hiervoor gebruikt (CSS is met oranje aangegeven) omdat ik dit heb gemaakt had ik zelf al een goede basis liggen voor wat ik ging maken en wat ik ervoor nodig had. Hieronder heb ik een plaatje ingevoegd:
 
+<img src="https://github.com/DamianR2004/connect-your-tribe-profile-card/assets/144007686/432ba526-3614-4d29-bfba-4bb155799c4a"  width="400">
 
 
 ### Ontwerp in Figma
@@ -75,6 +79,14 @@ Tenslotte heb ik ook nog het ontwerp in Figma gemaakt zodat ik het me beter in k
 
 ### Aantekeningen over values, types en operators.
 Ook kregen we verschillende aantekeningen over values, types en operators. Deze aantekeningen heb ik hieronder ingevoegd:
+
+
+<img width="200" alt="Scherm­afbeelding 2024-02-08 om 21 42 57" src="https://github.com/DamianR2004/connect-your-tribe-profile-card/assets/144007686/7be45e96-a838-4668-808a-5e7b4dd53121">
+
+<img width="200" alt="Scherm­afbeelding 2024-02-08 om 21 42 57" src="https://github.com/DamianR2004/connect-your-tribe-profile-card/assets/144007686/b1513325-bd7b-4f03-a5d2-c50eb7c1f956">
+
+<img width="200" alt="Scherm­afbeelding 2024-02-08 om 21 42 57" src="https://github.com/DamianR2004/connect-your-tribe-profile-card/assets/144007686/f831bdb3-3bc8-411c-9f68-8bb553b0dd73">
+
 
 ## Integreren
 
