@@ -138,3 +138,119 @@ Uiteindelijk heb ik mijn kaartje afgekregen en daar ben ik erg blij mee. Ik had 
 
 
 # 9 Februari 2024
+
+## Testen
+### Tips en tops eindresultaat
+Deze keer hebben we tips en tops gekregen op ons eindresultaat. Hieronder heb ik de foto's ingevoegd:
+
+
+### Bekijk site van 3 medestudenten
+
+Voor deze opdracht moesten we van 3 verschillende studenten de HTML, CSS en javascript bekijken en hier eventueel issues over inschieten. de 3 die ik heb gekozen zijn:
+
+
+
+1. Patrick
+
+HTML: Eerst heb ik even de HTML doorlopen en met hulp van de W3C validator heb ik verschillende issues ingeschoten namelijk:
+
+1. Gebruik eerst een heading voordat de P komt. Anders is het niet toegankelijk
+
+https://github.com/Patrickkhr/connect-your-tribe-profile-card/issues/1
+
+2. Geef de section die je gebruikt een naam of vervang hem met iets anders
+
+https://github.com/Patrickkhr/connect-your-tribe-profile-card/issues/3
+
+CSS:
+
+Ook heb ik nog even de CSS bekeken, dit zag er allemaal goed uit. Alles was erg goed genest en er is een duidelijk structuur aanwezig. Hierover heb ik een top als issue ingeschoten:
+
+https://github.com/Patrickkhr/connect-your-tribe-profile-card/issues/2
+ 
+JS:
+
+Ik kon helaas nog niks over de Javascript zeggen omdat dit niet aanwezig was.
+
+
+
+
+
+
+2. Ronaldo
+
+HTML: Ook bij Ronaldo heb ik de HTML bekeken een een issue ingeschoten namelijk:
+
+1. Button binnen een a element is niet mogelijk/legaal. 
+
+https://github.com/Ronabundy1/connect-your-tribe-profile-card/issues/4
+
+CSS:
+
+Ook bij Ronaldo zag de css er allemaal goed uit. Hier heb ik ook nog een top gegeven omdat het gebruik van de achtergrond kleuren heel fijn/accessible is. 
+
+https://github.com/Ronabundy1/connect-your-tribe-profile-card/issues/5
+
+JS:
+
+De javascript zag er ook goed uit, alles was goed gelinkt en werkte ook.
+
+
+
+
+
+
+3. Lemuel
+
+HTML: Tenslotte heb ik ook nog bij Lemuel even gekeken in zijn html en een test doorlopen met de HTML validator:
+
+1. Button binnen een a element is niet mogelijk/legaal. 
+
+https://github.com/Ronabundy1/connect-your-tribe-profile-card/issues/4
+
+CSS:
+
+Ook bij Ronaldo zag de css er allemaal goed uit. Hier heb ik ook nog een top gegeven omdat het gebruik van de achtergrond kleuren heel fijn/accessible is. 
+
+https://github.com/Ronabundy1/connect-your-tribe-profile-card/issues/5
+
+JS:
+
+De javascript zag er ook goed uit, alles was goed gelinkt en werkte ook.
+
+### Code Review 2e-jaars
+
+Ook heb ik nog een code review van een tweede-jaars gehad. Hier kreeg ik een paar tips(issues) en tops namelijk:
+
+Tips
+
+1. Kijk nog even naar de volgorde van de CSS 
+
+https://github.com/DamianR2004/connect-your-tribe-profile-card/issues/10
+
+
+
+2. Je kan door middel van SVGOMG korter svgs schrijven. Dit scheelt weer wat regels!
+
+https://github.com/DamianR2004/connect-your-tribe-profile-card/issues/9
+
+3. Je script van JS staat moet je naar de head.ejs verhuizen
+
+
+Tops:
+
+1. Data wordt correct opgehaald en er is goed begrip van de werking van deze functie!
+
+2. Er is goed begrip van de functionaliteit van partials en deze worden ook correct toegepast.
+
+3. Er is goed begrip van de functionaliteit van de public map, hier zijn de images, script en stylesheet uit opgehaald. Snapt het verschil tussen statische client side rendering en server side rendering.
+
+https://github.com/DamianR2004/connect-your-tribe-profile-card/issues/8
+
+4. Geen problemen in de W3C validator en een 100 score in lighthouse
+
+5. Site ziet er goed uit!
+
+
+
+
