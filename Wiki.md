@@ -8,7 +8,10 @@ In deze wiki laat ik de opbouw en progressie van deze zien door middel van de ve
 
 ### Aantekeningen over Node
 
-Op maandag heb ik verschillende aantekeningen gemaakt deze heb ik hieronder ingevoegd
+Op maandag heb ik verschillende aantekeningen gemaakt deze heb ik hieronder ingevoegd:
+
+![IMG_4497](https://github.com/DamianR2004/connect-your-tribe-profile-card/assets/144007686/a81b921f-3846-4be7-82d3-f6cff6ce2f45)
+
 
 ## Bouwen
 
